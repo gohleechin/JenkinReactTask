@@ -1,0 +1,15 @@
+
+{"products":
+            [
+            { "id": 1, "name": "iPhone17", "price": 1199, "in_Stock": true },
+            { "id": 2, "name": "Galaxy S26", "price": 1099, "in_Stock": true },
+            { "id": 3, "name": "Pixel 10 Pro", "price": 999, "in_Stock": false },
+            { "id": 4, "name": "MacBook Air M5", "price": 1599, "in_Stock": true },
+            { "id": 5, "name": "Surface Pro 12", "price": 1399, "in_Stock": false },
+            { "id": 6, "name": "Sony WH-2000XM6", "price": 449, "in_Stock": true },
+            { "id": 7, "name": "iPad Ultra", "price": 1299, "in_Stock": true },
+            { "id": 8, "name": "Dell XPS 17", "price": 1899, "in_Stock": false },
+            { "id": 9, "name": "Apple Watch X2", "price": 599, "in_Stock": true },
+            { "id": 10, "name": "Nintendo Switch Pro", "price": 499, "in_Stock": true }
+            ]
+}
