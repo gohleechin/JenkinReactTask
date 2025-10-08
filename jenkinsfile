@@ -2,7 +2,6 @@ pipeline {
   agent any
   options { timestamps() }
   environment {
-    SITE_DIR   = 'site'
     BUILD_DIR  = 'build'
     DEPLOY_DIR = '/var/www/site'
   }
@@ -24,7 +23,7 @@ pipeline {
           set -euo 
           rm -rf "${BUILD_DIR}"
           mkdir -p "${BUILD_DIR}"
-          cp -r "${SITE_DIR}/." "${BUILD_DIR}/"
+          cp -r build/. "${BUILD_DIR}/"
         '''
         archiveArtifacts artifacts: "${BUILD_DIR}/**", fingerprint: true
       }
